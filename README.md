@@ -14,3 +14,14 @@ Aspiring AI Engineer · Creative Technologist · Video Editor
 
 ## Tech
 HTML · CSS · JavaScript · GitHub Pages
+
+## Screenshots
+
+![Hero](port1.png)
+![About](port2.png)
+![Projects](port3.png)
+![Skills](port4.png)
+![Certifications](port5.png)
+![Beyond Code](port6.png)
+![Journey](port7.png)
+![Contact](port8.png)
