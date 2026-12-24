@@ -24,4 +24,5 @@ HTML · CSS · JavaScript · GitHub Pages
 ![Certifications](port5.png)
 ![Beyond Code](port6.png)
 ![Journey](port7.png)
-![Contact](port8.png)
+![Journey continued](port8.png)
+![Contact](port9.png)
