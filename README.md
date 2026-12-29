@@ -1,7 +1,7 @@
 # Tanushka Kamle — 3D Portfolio
 
-Scroll-driven 3D portfolio: **one fixed WebGL canvas, one set of 34 cards**
-(17 project screenshots, twice) that travel and morph between every section.
+Scroll-driven 3D portfolio: **one fixed WebGL canvas, one set of 36 cards**
+(18 project screenshots, twice) that travel and morph between every section.
 No per-section carousels; cards are created once and never destroyed.
 
 **Live:** https://kamletanushka-cloud.github.io/Tanushkas-portfolio/
@@ -28,7 +28,7 @@ No per-section carousels; cards are created once and never destroyed.
 7. **About** — certifications, skills, Beyond Code, journey
 8. **Contact** — form (mailto compose) + socials
 
-17 projects, newest first: SafeSight, Commit Critter, GlamCam, Price Prophet,
+18 projects, newest first: CampusConnect, SafeSight, Commit Critter, GlamCam, Price Prophet,
 PosePlay, StackSleuth, ReelRoom, ScamShield UPI, Museboard, Agent Atelier,
 PaperTrail, Exhibit A, Nova, Portfolio, Bestseller Lens, Voice Assistant,
 Brew & Beyond.
