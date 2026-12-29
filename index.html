@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="only light">
 <title>Tanushka Kamle — AI Engineer & Creative Technologist</title>
-<meta name="description" content="Tanushka Kamle — MCA student, aspiring AI engineer, content creator and video editor. I make videos people watch and websites people use.">
+<meta name="description" content="Tanushka Kamle — MCA student, aspiring AI engineer, content creator and video editor. I make videos people watch and websites people remember.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:only light;--cream:#f6f1e7;--cream2:#efe7d8;--ink:#14120e;--muted:#6f6a5e;--blue:#2440e0;--blue-d:#1a2fb0;--line:#ddd3bf;--card:#fffdf8}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--cream);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{overflow-x:hidden;background:var(--cream);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 .serif{font-family:Fraunces,Georgia,serif}
 header.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 4vw;background:rgba(246,241,231,.92);backdrop-filter:blur(10px)}
@@ -185,6 +185,50 @@ footer.in .big .line-inner{transform:none}
  .work .shot img{transform:none}
 }
 
+
+/* ===== Halvo exact motion ===== */
+.hero{position:relative;overflow:visible}
+.hero h1{position:relative;z-index:1;transition:filter .2s linear,opacity .2s linear}
+.stream{position:absolute;left:50%;top:52%;width:120vw;max-width:1500px;height:340px;transform:translate(-50%,-50%);z-index:2;pointer-events:none;perspective:900px}
+.stream .scard{position:absolute;left:0;top:0;width:108px;aspect-ratio:4/3;border-radius:12px;overflow:hidden;box-shadow:0 18px 40px rgba(20,18,14,.28);will-change:transform}
+.stream .scard img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.hero .sub,.hero .who,.hero .arrow-btn,.hero .avail{position:relative;z-index:3}
+.river{position:relative;overflow:hidden;max-width:none;padding:14vh 4vw;background:var(--cream)}
+.river-text{position:relative;z-index:3;max-width:340px}
+.river-text h2{font-family:Fraunces,serif;font-weight:500;font-size:clamp(30px,3.6vw,46px);line-height:1.18;letter-spacing:-1px}
+.river-text h2 em{font-style:italic;color:var(--blue)}
+.river-text p{margin-top:18px;color:var(--muted);line-height:1.65;font-size:15.5px}
+.conveyor{position:absolute;inset:0;perspective:1100px;pointer-events:none}
+.conveyor .ccard{position:absolute;left:0;bottom:0;width:230px;aspect-ratio:4/3;border-radius:16px;overflow:hidden;box-shadow:0 24px 50px rgba(20,18,14,.30);will-change:transform;animation:convey 16s linear infinite}
+.conveyor .ccard img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+@keyframes convey{
+ 0%{transform:translate(-18vw,26vh) rotateY(52deg) rotateZ(-24deg) scale(.55);opacity:0}
+ 12%{opacity:1}
+ 45%{transform:translate(38vw,-16vh) rotateY(8deg) rotateZ(-7deg) scale(1.05);opacity:1}
+ 78%{transform:translate(82vw,-52vh) rotateY(-42deg) rotateZ(4deg) scale(.62);opacity:1}
+ 100%{transform:translate(112vw,-78vh) rotateY(-58deg) rotateZ(9deg) scale(.4);opacity:0}}
+.ring-sec{background:#17181c;color:#f6f1e7;max-width:none;overflow:hidden;text-align:center;padding:12vh 4vw}
+.ring-sec .eyebrow{color:#8fa2ff}
+.ring-sec h2{font-family:Fraunces,serif;font-weight:500;font-size:clamp(34px,5vw,60px);letter-spacing:-1.5px;margin:14px 0 8px}
+.ring-sec h2 em{font-style:italic;color:#8fa2ff}
+.ring-sec p{color:#b9bcc7;max-width:520px;margin:0 auto;line-height:1.65}
+.ring{position:relative;width:min(88vw,760px);aspect-ratio:1;margin:5vh auto 0;animation:ringspin 46s linear infinite}
+.ring .rcard{position:absolute;left:50%;top:50%;width:150px;aspect-ratio:4/3;border-radius:12px;overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.5)}
+.ring .rcard img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.ring-hole{animation:ringspinrev 46s linear infinite;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:34%;aspect-ratio:1;border-radius:50%;background:#0b0c0f;box-shadow:inset 0 0 60px #000,0 0 0 1px #26272e;display:grid;place-items:center;font-family:Fraunces,serif;font-style:italic;color:#8fa2ff;font-size:clamp(16px,2.4vw,24px);text-align:center;padding:10px}
+@keyframes ringspin{to{transform:rotate(360deg)}}@keyframes ringspinrev{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(-360deg)}}
+#work{background:linear-gradient(160deg,#2b47e8,#1a2fb0);max-width:none;border-radius:36px;margin:0 14px;color:#f6f1e7}
+#work .eyebrow{color:#b9c4ff}#work .sec-head h2 em{color:#fff;font-style:italic}
+#work .meta{color:#c9d2ff}#work .work-meta{color:#b9c4ff}#work .work-desc{color:#e3e8ff}
+#work .work-cap h3 span{color:#b9c4ff}
+#work .work-links a{color:#fff;border-color:#fff}
+#work .shot{box-shadow:0 24px 50px rgba(8,12,60,.45)}
+.blue-marquee{overflow:hidden;margin:0 -4vw 6vh;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.bm-row{display:flex;gap:18px;width:max-content;padding:9px 0;animation:scrollx 38s linear infinite}
+.bm-row.rev{animation-direction:reverse;animation-duration:46s}
+.bm-row img{width:210px;aspect-ratio:4/3;object-fit:cover;object-position:top;border-radius:14px;display:block;box-shadow:0 16px 36px rgba(8,12,60,.4)}
+@media(max-width:700px){.stream .scard{width:68px}.stream{height:230px}.conveyor .ccard{width:140px}.ring .rcard{width:92px}.bm-row img{width:140px}.river-text{max-width:250px}}
+@media(prefers-reduced-motion:reduce){.conveyor .ccard,.ring,.bm-row{animation:none}.stream{display:none}}
 </style>
 </head>
 <body>
@@ -199,8 +243,8 @@ footer.in .big .line-inner{transform:none}
 
 <div class="hero">
   <span class="avail"><i></i>Available for internships — 2027</span>
-  <h1>I build <em>intelligent</em><br>products people<br>actually <em>use.</em></h1>
-  <p class="sub">I'm Tanushka Kamle — an MCA student and aspiring AI engineer with a video editor's eye. I make videos people watch and websites people use.</p>
+  <h1 id="heroH1">I build <em>websites</em><br>that people<br><em>remember.</em></h1><div class="stream" id="stream" aria-hidden="true"></div>
+  <p class="sub">I'm Tanushka Kamle — an MCA student and aspiring AI engineer with a video editor's eye. I make videos people watch and websites people remember.</p>
   <p class="who">AI Engineer · Video Editor · Indore, India</p>
   <a class="arrow-btn" href="#work" aria-label="See selected work">↓</a>
 </div>
@@ -213,77 +257,89 @@ footer.in .big .line-inner{transform:none}
 
 <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>SafeSight</span><b>✦</b><span><em>Computer Vision</em></span><b>✦</b><span>Commit Critter</span><b>✦</b><span><em>Machine Learning</em></span><b>✦</b><span>GlamCam</span><b>✦</b><span><em>MediaPipe</em></span><b>✦</b><span>Price Prophet</span><b>✦</b><span><em>LangGraph</em></span><b>✦</b><span>ReelRoom</span><b>✦</b><span><em>Socket.IO</em></span><b>✦</b><span>ScamShield UPI</span><b>✦</b><span><em>Supabase</em></span><b>✦</b><span>PaperTrail</span><b>✦</b><span><em>RAG</em></span><b>✦</b><span>Nova</span><b>✦</b><span><em>Video Editing</em></span><b>✦</b><span>SafeSight</span><b>✦</b><span><em>Computer Vision</em></span><b>✦</b><span>Commit Critter</span><b>✦</b><span><em>Machine Learning</em></span><b>✦</b><span>GlamCam</span><b>✦</b><span><em>MediaPipe</em></span><b>✦</b><span>Price Prophet</span><b>✦</b><span><em>LangGraph</em></span><b>✦</b><span>ReelRoom</span><b>✦</b><span><em>Socket.IO</em></span><b>✦</b><span>ScamShield UPI</span><b>✦</b><span><em>Supabase</em></span><b>✦</b><span>PaperTrail</span><b>✦</b><span><em>RAG</em></span><b>✦</b><span>Nova</span><b>✦</b><span><em>Video Editing</em></span><b>✦</b></div></div>
 
+
+<section class="river" aria-label="How projects come together">
+ <div class="conveyor" aria-hidden="true"><div class="ccard" style="animation-delay:0.00s"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/safesight/main/screenshots/detector.png" alt=""></div><div class="ccard" style="animation-delay:-1.45s"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/commit-critter/main/screenshots/s1-studio.png" alt=""></div><div class="ccard" style="animation-delay:-2.90s"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/glamcam/main/screenshots/s1-studio.png" alt=""></div><div class="ccard" style="animation-delay:-4.35s"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/price-prophet/main/screenshots/s1-predictor.png" alt=""></div><div class="ccard" style="animation-delay:-5.80s"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/poseplay/main/screenshots/s1-game.png" alt=""></div><div class="ccard" style="animation-delay:-7.25s"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/stacksleuth/main/screenshots/s1-explainer.png" alt=""></div><div class="ccard" style="animation-delay:-8.70s"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/reelroom/main/screenshots/s1-home.png" alt=""></div><div class="ccard" style="animation-delay:-10.15s"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/scamshield-upi/main/screenshots/s1-checker.png" alt=""></div><div class="ccard" style="animation-delay:-11.60s"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/museboard/main/screenshots/m1.jpg" alt=""></div><div class="ccard" style="animation-delay:-13.05s"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/agent-atelier/main/screenshots/a1.png" alt=""></div><div class="ccard" style="animation-delay:-14.50s"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/paper-trail/main/screenshots/p1.png" alt=""></div></div>
+ <div class="river-text"><p class="eyebrow">The pile of ideas</p>
+ <h2>Every project starts as a pile of <em>ideas.</em> I pull out the one that <em>ships.</em></h2>
+ <p>Seventeen live builds — AI models, AR try-ons, watch parties, safety detectors. Each one started messy, got tested like a real user would break it, and shipped.</p></div>
+</section>
+<section class="ring-sec" aria-label="All projects">
+ <p class="eyebrow">Never static</p><h2>Always <em>building.</em></h2>
+ <p>One project at a time, around the clock — the work keeps moving even when the semester doesn't slow down.</p>
+ <div class="ring" aria-hidden="true"><div class="rcard" style="transform:translate(-50%,-50%) rotate(0deg) translateY(calc(min(88vw,760px)/-2.55)) rotate(90deg)"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/safesight/main/screenshots/detector.png" alt=""></div><div class="rcard" style="transform:translate(-50%,-50%) rotate(30deg) translateY(calc(min(88vw,760px)/-2.55)) rotate(90deg)"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/commit-critter/main/screenshots/s1-studio.png" alt=""></div><div class="rcard" style="transform:translate(-50%,-50%) rotate(60deg) translateY(calc(min(88vw,760px)/-2.55)) rotate(90deg)"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/glamcam/main/screenshots/s1-studio.png" alt=""></div><div class="rcard" style="transform:translate(-50%,-50%) rotate(90deg) translateY(calc(min(88vw,760px)/-2.55)) rotate(90deg)"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/price-prophet/main/screenshots/s1-predictor.png" alt=""></div><div class="rcard" style="transform:translate(-50%,-50%) rotate(120deg) translateY(calc(min(88vw,760px)/-2.55)) rotate(90deg)"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/poseplay/main/screenshots/s1-game.png" alt=""></div><div class="rcard" style="transform:translate(-50%,-50%) rotate(150deg) translateY(calc(min(88vw,760px)/-2.55)) rotate(90deg)"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/stacksleuth/main/screenshots/s1-explainer.png" alt=""></div><div class="rcard" style="transform:translate(-50%,-50%) rotate(180deg) translateY(calc(min(88vw,760px)/-2.55)) rotate(90deg)"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/reelroom/main/screenshots/s1-home.png" alt=""></div><div class="rcard" style="transform:translate(-50%,-50%) rotate(210deg) translateY(calc(min(88vw,760px)/-2.55)) rotate(90deg)"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/scamshield-upi/main/screenshots/s1-checker.png" alt=""></div><div class="rcard" style="transform:translate(-50%,-50%) rotate(240deg) translateY(calc(min(88vw,760px)/-2.55)) rotate(90deg)"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/museboard/main/screenshots/m1.jpg" alt=""></div><div class="rcard" style="transform:translate(-50%,-50%) rotate(270deg) translateY(calc(min(88vw,760px)/-2.55)) rotate(90deg)"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/agent-atelier/main/screenshots/a1.png" alt=""></div><div class="rcard" style="transform:translate(-50%,-50%) rotate(300deg) translateY(calc(min(88vw,760px)/-2.55)) rotate(90deg)"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/paper-trail/main/screenshots/p1.png" alt=""></div><div class="rcard" style="transform:translate(-50%,-50%) rotate(330deg) translateY(calc(min(88vw,760px)/-2.55)) rotate(90deg)"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/exhibit-a/main/screenshots/A1.png" alt=""></div><div class="ring-hole">17 live<br>projects</div></div>
+</section>
 <section id="work">
   <div class="sec-head">
     <div><p class="eyebrow">(01) — Selected Work</p><h2>Selected <em>Work</em></h2></div>
     <p class="meta">2026 / Work (17)</p>
   </div>
-  <div class="grid">
-<article class="work reveal"><a class="shot" href="https://safesight-4g6g.onrender.com" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/safesight/main/screenshots/detector.png" alt="SafeSight screenshot" loading="lazy" onerror="this.parentNode.classList.add('typo');this.insertAdjacentHTML('afterend','<span class=typo-name>'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(01)</span></a>
+  <div class="blue-marquee" aria-hidden="true"><div class="bm-row"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/safesight/main/screenshots/detector.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/commit-critter/main/screenshots/s1-studio.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/glamcam/main/screenshots/s1-studio.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/price-prophet/main/screenshots/s1-predictor.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/poseplay/main/screenshots/s1-game.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/stacksleuth/main/screenshots/s1-explainer.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/reelroom/main/screenshots/s1-home.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/scamshield-upi/main/screenshots/s1-checker.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/museboard/main/screenshots/m1.jpg" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/safesight/main/screenshots/detector.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/commit-critter/main/screenshots/s1-studio.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/glamcam/main/screenshots/s1-studio.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/price-prophet/main/screenshots/s1-predictor.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/poseplay/main/screenshots/s1-game.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/stacksleuth/main/screenshots/s1-explainer.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/reelroom/main/screenshots/s1-home.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/scamshield-upi/main/screenshots/s1-checker.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/museboard/main/screenshots/m1.jpg" alt=""></div><div class="bm-row rev"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/agent-atelier/main/screenshots/a1.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/paper-trail/main/screenshots/p1.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/exhibit-a/main/screenshots/A1.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/nova-ai/main/screenshots/nova1.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/Tanushkas-portfolio/main/port1.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/bestseller-lens/main/lens1.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/voice-assistant/main/voice1.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/brew-and-beyond/main/brew%26b1.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/agent-atelier/main/screenshots/a1.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/paper-trail/main/screenshots/p1.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/exhibit-a/main/screenshots/A1.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/nova-ai/main/screenshots/nova1.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/Tanushkas-portfolio/main/port1.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/bestseller-lens/main/lens1.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/voice-assistant/main/voice1.png" alt=""><img src="https://raw.githubusercontent.com/kamletanushka-cloud/brew-and-beyond/main/brew%26b1.png" alt=""></div></div><div class="grid">
+<article class="work reveal"><a class="shot" href="https://safesight-4g6g.onrender.com" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/safesight/main/screenshots/detector.png" alt="SafeSight screenshot" loading="lazy">'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(01)</span></a>
 <div class="work-cap"><h3>SafeSight <span>— YOLOv8</span></h3><p class="work-meta">YOLOv8 · Computer Vision · ONNX · Flask · 2026</p>
 <p class="work-desc">PPE safety object detection — YOLOv8 fine-tuned by me (mAP50 0.767, NO-Hardhat 0.911) flagging helmet/vest violations per worker across photo, video and live camera. 16 tests + CI.</p>
 <p class="work-links"><a href="https://safesight-4g6g.onrender.com" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/safesight" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
-<article class="work reveal"><a class="shot" href="https://commit-critter-nu.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/commit-critter/main/screenshots/s1-studio.png" alt="Commit Critter screenshot" loading="lazy" onerror="this.parentNode.classList.add('typo');this.insertAdjacentHTML('afterend','<span class=typo-name>'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(02)</span></a>
+<article class="work reveal"><a class="shot" href="https://commit-critter-nu.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/commit-critter/main/screenshots/s1-studio.png" alt="Commit Critter screenshot" loading="lazy">'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(02)</span></a>
 <div class="work-cap"><h3>Commit Critter <span>— GitHub API</span></h3><p class="work-meta">GitHub API · SVG · Pixel Art · 2026</p>
 <p class="work-desc">A pixel pet that evolves from your GitHub activity — feed it commits, watch it grow, share it anywhere with a live SVG card. 18 tests + CI.</p>
 <p class="work-links"><a href="https://commit-critter-nu.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/commit-critter" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
-<article class="work reveal"><a class="shot" href="https://glamcam.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/glamcam/main/screenshots/s1-studio.png" alt="GlamCam screenshot" loading="lazy" onerror="this.parentNode.classList.add('typo');this.insertAdjacentHTML('afterend','<span class=typo-name>'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(03)</span></a>
+<article class="work reveal"><a class="shot" href="https://glamcam.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/glamcam/main/screenshots/s1-studio.png" alt="GlamCam screenshot" loading="lazy">'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(03)</span></a>
 <div class="work-cap"><h3>GlamCam <span>— MediaPipe</span></h3><p class="work-meta">MediaPipe · Face Mesh · AR · 2026</p>
 <p class="work-desc">AR makeup try-on with a MediaPipe face mesh — 24 shades mapped to your face in real time, with saved looks. 17 tests + CI.</p>
 <p class="work-links"><a href="https://glamcam.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/glamcam" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
-<article class="work reveal"><a class="shot" href="https://price-prophet-mocha.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/price-prophet/main/screenshots/s1-predictor.png" alt="Price Prophet screenshot" loading="lazy" onerror="this.parentNode.classList.add('typo');this.insertAdjacentHTML('afterend','<span class=typo-name>'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(04)</span></a>
+<article class="work reveal"><a class="shot" href="https://price-prophet-mocha.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/price-prophet/main/screenshots/s1-predictor.png" alt="Price Prophet screenshot" loading="lazy">'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(04)</span></a>
 <div class="work-cap"><h3>Price Prophet <span>— Machine Learning</span></h3><p class="work-meta">Machine Learning · Regression · Data Viz · 2026</p>
 <p class="work-desc">Machine-learning rent prediction built from scratch — R² 0.974 with a waterfall breakdown showing what drives every estimate. 23 tests + CI.</p>
 <p class="work-links"><a href="https://price-prophet-mocha.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/price-prophet" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
-<article class="work reveal"><a class="shot" href="https://poseplay-three.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/poseplay/main/screenshots/s1-game.png" alt="PosePlay screenshot" loading="lazy" onerror="this.parentNode.classList.add('typo');this.insertAdjacentHTML('afterend','<span class=typo-name>'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(05)</span></a>
+<article class="work reveal"><a class="shot" href="https://poseplay-three.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/poseplay/main/screenshots/s1-game.png" alt="PosePlay screenshot" loading="lazy">'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(05)</span></a>
 <div class="work-cap"><h3>PosePlay <span>— MediaPipe</span></h3><p class="work-meta">MediaPipe · Next.js · TypeScript · 2026</p>
 <p class="work-desc">A hand-tracking arcade game — catch stars and dodge bombs with your hand on webcam, with mouse/touch fallback. 23 tests + CI.</p>
 <p class="work-links"><a href="https://poseplay-three.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/poseplay" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
-<article class="work reveal"><a class="shot typo" href="https://stacksleuth-five.vercel.app" target="_blank" rel="noopener"><span class="typo-name">StackSleuth</span><span class="shot-num">(06)</span></a>
+<article class="work reveal"><a class="shot" href="https://stacksleuth-five.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/stacksleuth/main/screenshots/s1-explainer.png" alt="StackSleuth screenshot" loading="lazy"><span class="shot-num">(06)</span></a>
 <div class="work-cap"><h3>StackSleuth <span>— Next.js</span></h3><p class="work-meta">Next.js · TypeScript · Vitest · 2026</p>
 <p class="work-desc">An explainable error explainer — paste a stack trace and get ranked causes and exact fixes from 32 patterns. 44 tests + CI.</p>
 <p class="work-links"><a href="https://stacksleuth-five.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/stacksleuth" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
-<article class="work reveal"><a class="shot" href="https://reelroom-60fq.onrender.com" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/reelroom/main/screenshots/s1-home.png" alt="ReelRoom screenshot" loading="lazy" onerror="this.parentNode.classList.add('typo');this.insertAdjacentHTML('afterend','<span class=typo-name>'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(07)</span></a>
+<article class="work reveal"><a class="shot" href="https://reelroom-60fq.onrender.com" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/reelroom/main/screenshots/s1-home.png" alt="ReelRoom screenshot" loading="lazy">'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(07)</span></a>
 <div class="work-cap"><h3>ReelRoom <span>— Socket.IO</span></h3><p class="work-meta">Socket.IO · Next.js · TypeScript · 2026</p>
 <p class="work-desc">A Socket.IO watch-party — synced YouTube playback in shared rooms with live chat and reactions. 9 tests + CI.</p>
 <p class="work-links"><a href="https://reelroom-60fq.onrender.com" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/reelroom" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
-<article class="work reveal"><a class="shot typo" href="https://scamshield-upi-hazel.vercel.app" target="_blank" rel="noopener"><span class="typo-name">ScamShield UPI</span><span class="shot-num">(08)</span></a>
+<article class="work reveal"><a class="shot" href="https://scamshield-upi-hazel.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/scamshield-upi/main/screenshots/s1-checker.png" alt="ScamShield UPI screenshot" loading="lazy"><span class="shot-num">(08)</span></a>
 <div class="work-cap"><h3>ScamShield UPI <span>— Next.js</span></h3><p class="work-meta">Next.js · TypeScript · Security · 2026</p>
 <p class="work-desc">An explainable UPI risk checker — scores payment requests and QR payloads to catch collect-request tricks and impersonation. Tests + CI.</p>
 <p class="work-links"><a href="https://scamshield-upi-hazel.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/scamshield-upi" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
-<article class="work reveal"><a class="shot typo" href="https://museboard-ten.vercel.app" target="_blank" rel="noopener"><span class="typo-name">Museboard</span><span class="shot-num">(09)</span></a>
+<article class="work reveal"><a class="shot" href="https://museboard-ten.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/museboard/main/screenshots/m1.jpg" alt="Museboard screenshot" loading="lazy"><span class="shot-num">(09)</span></a>
 <div class="work-cap"><h3>Museboard <span>— Next.js</span></h3><p class="work-meta">Next.js · Supabase · Postgres · RLS · 2026</p>
 <p class="work-desc">A moodboard for your muses — upload photos and doodles, file them into named collections, public or private, persisted in Supabase.</p>
 <p class="work-links"><a href="https://museboard-ten.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/museboard" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
-<article class="work reveal"><a class="shot typo" href="https://agent-atelier-alpha.vercel.app" target="_blank" rel="noopener"><span class="typo-name">Agent Atelier</span><span class="shot-num">(10)</span></a>
+<article class="work reveal"><a class="shot" href="https://agent-atelier-alpha.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/agent-atelier/main/screenshots/a1.png" alt="Agent Atelier screenshot" loading="lazy"><span class="shot-num">(10)</span></a>
 <div class="work-cap"><h3>Agent Atelier <span>— LangGraph</span></h3><p class="work-meta">LangGraph · Gemini · Multi-Agent · 2026</p>
 <p class="work-desc">One brief, a whole creative crew — a LangGraph planner, four parallel specialists and a judge that scores and sends weak work back for revision.</p>
 <p class="work-links"><a href="https://agent-atelier-alpha.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/agent-atelier" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
-<article class="work reveal"><a class="shot typo" href="https://paper-trail-three-plum.vercel.app" target="_blank" rel="noopener"><span class="typo-name">PaperTrail</span><span class="shot-num">(11)</span></a>
+<article class="work reveal"><a class="shot" href="https://paper-trail-three-plum.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/paper-trail/main/screenshots/p1.png" alt="PaperTrail screenshot" loading="lazy"><span class="shot-num">(11)</span></a>
 <div class="work-cap"><h3>PaperTrail <span>— RAG</span></h3><p class="work-meta">RAG · Embeddings · Gemini · 2026</p>
 <p class="work-desc">Ask your documents, follow the trail — a private-by-design RAG document brain that answers with citations to the exact source chunks.</p>
 <p class="work-links"><a href="https://paper-trail-three-plum.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/paper-trail" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
-<article class="work reveal"><a class="shot typo" href="https://exhibit-a-lac.vercel.app" target="_blank" rel="noopener"><span class="typo-name">Exhibit A</span><span class="shot-num">(12)</span></a>
+<article class="work reveal"><a class="shot" href="https://exhibit-a-lac.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/exhibit-a/main/screenshots/A1.png" alt="Exhibit A screenshot" loading="lazy"><span class="shot-num">(12)</span></a>
 <div class="work-cap"><h3>Exhibit A <span>— Next.js</span></h3><p class="work-meta">Next.js · Gemini · UX Design · 2026</p>
 <p class="work-desc">Your checkout, under investigation — AI spots hidden charges, fake urgency and preselected add-ons, then stamps a Trap Score verdict.</p>
 <p class="work-links"><a href="https://exhibit-a-lac.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/exhibit-a" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
-<article class="work reveal"><a class="shot typo" href="https://nova-ai-one-pi.vercel.app" target="_blank" rel="noopener"><span class="typo-name">Nova</span><span class="shot-num">(13)</span></a>
+<article class="work reveal"><a class="shot" href="https://nova-ai-one-pi.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/nova-ai/main/screenshots/nova1.png" alt="Nova screenshot" loading="lazy"><span class="shot-num">(13)</span></a>
 <div class="work-cap"><h3>Nova <span>— Next.js</span></h3><p class="work-meta">Next.js · Gemini · Tailwind CSS · 2026</p>
 <p class="work-desc">A cosmic AI companion — streaming Gemini replies, persona modes, image understanding, voice input and saved chats.</p>
 <p class="work-links"><a href="https://nova-ai-one-pi.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/nova-ai" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
-<article class="work reveal"><a class="shot typo" href="https://kamletanushka-cloud.github.io/Tanushkas-portfolio/" target="_blank" rel="noopener"><span class="typo-name">Tanushka's Portfolio</span><span class="shot-num">(14)</span></a>
+<article class="work reveal"><a class="shot" href="https://kamletanushka-cloud.github.io/Tanushkas-portfolio/" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/Tanushkas-portfolio/main/port1.png" alt="Tanushka's Portfolio screenshot" loading="lazy"><span class="shot-num">(14)</span></a>
 <div class="work-cap"><h3>Tanushka's Portfolio <span>— HTML</span></h3><p class="work-meta">HTML · CSS · JavaScript · GitHub Pages · 2026</p>
 <p class="work-desc">This very website — personal, curated and detailed, redesigned in a minimal editorial style.</p>
 <p class="work-links"><a href="https://kamletanushka-cloud.github.io/Tanushkas-portfolio/" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/Tanushkas-portfolio" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
-<article class="work reveal"><a class="shot typo" href="https://bestseller-lens.onrender.com" target="_blank" rel="noopener"><span class="typo-name">Bestseller Lens</span><span class="shot-num">(15)</span></a>
+<article class="work reveal"><a class="shot" href="https://bestseller-lens.onrender.com" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/bestseller-lens/main/lens1.png" alt="Bestseller Lens screenshot" loading="lazy"><span class="shot-num">(15)</span></a>
 <div class="work-cap"><h3>Bestseller Lens <span>— pandas</span></h3><p class="work-meta">pandas · Flask · Chart.js · 2026</p>
 <p class="work-desc">Data dashboard analysing Amazon best-selling books — ratings, reviews, prices, genres, top authors and a personal reading list.</p>
 <p class="work-links"><a href="https://bestseller-lens.onrender.com" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/bestseller-lens" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
-<article class="work reveal"><a class="shot typo" href="https://voice-assistant-qh0c.onrender.com" target="_blank" rel="noopener"><span class="typo-name">Voice Assistant</span><span class="shot-num">(16)</span></a>
+<article class="work reveal"><a class="shot" href="https://voice-assistant-qh0c.onrender.com" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/voice-assistant/main/voice1.png" alt="Voice Assistant screenshot" loading="lazy"><span class="shot-num">(16)</span></a>
 <div class="work-cap"><h3>Voice Assistant <span>— Python</span></h3><p class="work-meta">Python · Flask · Web Speech API · 2026</p>
 <p class="work-desc">Speak commands, hear replies — weather, daily briefing, reminders, notes, timers and music, powered by a Python brain.</p>
 <p class="work-links"><a href="https://voice-assistant-qh0c.onrender.com" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/voice-assistant" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
-<article class="work reveal"><a class="shot typo" href="https://brew-and-beyond-198v.onrender.com" target="_blank" rel="noopener"><span class="typo-name">Brew & Beyond</span><span class="shot-num">(17)</span></a>
+<article class="work reveal"><a class="shot" href="https://brew-and-beyond-198v.onrender.com" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/brew-and-beyond/main/brew%26b1.png" alt="Brew & Beyond screenshot" loading="lazy"><span class="shot-num">(17)</span></a>
 <div class="work-cap"><h3>Brew & Beyond <span>— Flask</span></h3><p class="work-meta">Flask · SQLite · Leaflet · 2026</p>
 <p class="work-desc">Café discovery web app — search any city or find cafés near you on an interactive map, filter results, curate favourites.</p>
 <p class="work-links"><a href="https://brew-and-beyond-198v.onrender.com" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/brew-and-beyond" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
@@ -372,7 +428,6 @@ footer.in .big .line-inner{transform:none}
 
 <footer>
   <div class="big">Tanushka <em>Kamle</em><br>builds <em>alive.</em></div>
-  <span>Editor by day, coder by night. Learning, building, shipping — one project at a time.</span>
   <span>© 2026 Tanushka Kamle · Indore, India</span>
 </footer>
 
@@ -460,6 +515,46 @@ if(fine&&!reduced){
   el.addEventListener('mouseleave',()=>cur.classList.remove('big'));
  });
 }
+})();
+</script>
+
+<script>
+(function(){
+ var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var names=["safesight", "commit-critter", "glamcam", "price-prophet", "poseplay", "stacksleuth", "reelroom", "scamshield-upi", "museboard", "agent-atelier", "papertrail", "exhibit-a", "nova", "portfolio", "bestseller-lens", "voice-assistant", "brew-and-beyond"];
+ var URLS={"safesight":"https://raw.githubusercontent.com/kamletanushka-cloud/safesight/main/screenshots/detector.png","commit-critter":"https://raw.githubusercontent.com/kamletanushka-cloud/commit-critter/main/screenshots/s1-studio.png","glamcam":"https://raw.githubusercontent.com/kamletanushka-cloud/glamcam/main/screenshots/s1-studio.png","price-prophet":"https://raw.githubusercontent.com/kamletanushka-cloud/price-prophet/main/screenshots/s1-predictor.png","poseplay":"https://raw.githubusercontent.com/kamletanushka-cloud/poseplay/main/screenshots/s1-game.png","stacksleuth":"https://raw.githubusercontent.com/kamletanushka-cloud/stacksleuth/main/screenshots/s1-explainer.png","reelroom":"https://raw.githubusercontent.com/kamletanushka-cloud/reelroom/main/screenshots/s1-home.png","scamshield-upi":"https://raw.githubusercontent.com/kamletanushka-cloud/scamshield-upi/main/screenshots/s1-checker.png","museboard":"https://raw.githubusercontent.com/kamletanushka-cloud/museboard/main/screenshots/m1.jpg","agent-atelier":"https://raw.githubusercontent.com/kamletanushka-cloud/agent-atelier/main/screenshots/a1.png","papertrail":"https://raw.githubusercontent.com/kamletanushka-cloud/paper-trail/main/screenshots/p1.png","exhibit-a":"https://raw.githubusercontent.com/kamletanushka-cloud/exhibit-a/main/screenshots/A1.png","nova":"https://raw.githubusercontent.com/kamletanushka-cloud/nova-ai/main/screenshots/nova1.png","portfolio":"https://raw.githubusercontent.com/kamletanushka-cloud/Tanushkas-portfolio/main/port1.png","bestseller-lens":"https://raw.githubusercontent.com/kamletanushka-cloud/bestseller-lens/main/lens1.png","voice-assistant":"https://raw.githubusercontent.com/kamletanushka-cloud/voice-assistant/main/voice1.png","brew-and-beyond":"https://raw.githubusercontent.com/kamletanushka-cloud/brew-and-beyond/main/brew%26b1.png"};
+ var stream=document.getElementById('stream'); if(!stream) return;
+ var N=9,cards=[];
+ for(var i=0;i<N;i++){var d=document.createElement('div');d.className='scard';
+  d.innerHTML='<img src="'+URLS[names[i%names.length]]+'" alt="">';
+  stream.appendChild(d);cards.push(d);}
+ function frame(now){
+  var W=stream.clientWidth,H=stream.clientHeight;
+  for(var i=0;i<N;i++){
+   var t=((now/14000)+(i/N))%1;               /* loop progress */
+   var x=-0.12+t*1.24;                          /* left -> right */
+   var arc=Math.sin(t*Math.PI);                 /* shallow arc */
+   var y=0.78-arc*0.52-(t*0.18);                /* rises then flattens right */
+   var tilt=35*(1-t)-6*t;                       /* tangent: 35deg -> flat */
+   var ry=-38+52*t;                             /* 3D rotateY sweep */
+   var sc=0.62+arc*0.38;
+   cards[i].style.transform='translate('+(x*W)+'px,'+(y*H)+'px) rotateZ('+(-tilt)+'deg) rotateY('+ry+'deg) scale('+sc+')';
+   cards[i].style.opacity=(t<0.06?t/0.06:(t>0.94?(1-t)/0.06:1)).toFixed(2);
+   cards[i].style.zIndex=String(10+Math.round(arc*10));
+  }
+  if(!reduced) requestAnimationFrame(frame);
+ }
+ requestAnimationFrame(frame);
+ /* scroll: stream zooms 3-4x across headline, headline blur-fades, cards fly top-right */
+ var h1=document.getElementById('heroH1'),hero=document.querySelector('.hero');
+ function onScroll(){
+  var r=hero.getBoundingClientRect();
+  var p=Math.min(1,Math.max(0,-r.top/(hero.offsetHeight*0.9)));
+  stream.style.transform='translate(-50%,-50%) translate('+(p*26)+'vw,'+(-p*30)+'vh) scale('+(1+p*2.6)+')';
+  stream.style.opacity=String(1-Math.max(0,p-0.72)/0.28);
+  h1.style.filter='blur('+(p*10)+'px)'; h1.style.opacity=String(1-p*0.85);
+ }
+ if(!reduced){addEventListener('scroll',function(){requestAnimationFrame(onScroll)},{passive:true});onScroll();}
 })();
 </script>
 </body>
