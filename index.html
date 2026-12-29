@@ -86,6 +86,11 @@ section.page{background:rgba(229,226,223,.94);padding:12vh 6vw;max-width:none}
 .timeline div{display:flex;justify-content:space-between;gap:24px;padding:18px 0;border-bottom:1px solid #c9c3bd}
 .timeline b{font-family:"Instrument Serif",serif;font-weight:400;font-size:22px}
 .timeline span{color:var(--muted);font-size:14px;text-align:right;max-width:55%;line-height:1.55}
+.about-grid{display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:44px;align-items:start;margin-bottom:54px}
+figure.photo{margin:0}figure.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:24px;display:block;box-shadow:0 30px 60px rgba(23,19,28,.22)}
+figure.photo figcaption{font-family:"Instrument Serif",serif;font-style:italic;font-size:19px;color:var(--plum);margin-top:14px}
+.mini img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:14px;display:block;margin-bottom:16px}
+.journey-grid{display:grid;grid-template-columns:minmax(240px,360px) 1fr;gap:44px;align-items:start}
 .pills{display:flex;flex-wrap:wrap;gap:9px;margin:16px 0 40px;max-width:900px}
 .pills span{border:1px solid #c9c3bd;border-radius:999px;padding:9px 16px;font-size:13px;background:#f2efec}
 form.contact{display:grid;gap:14px;max-width:640px;margin:30px 0}
@@ -113,7 +118,7 @@ footer{position:relative;z-index:2;background:rgba(229,226,223,.94);padding:26px
  .work-grid{grid-template-columns:repeat(2,1fr);gap:8px 10px;max-width:218px}
  #workText{padding:76px 5vw 8px}#workText h2{font-size:34px}.cell.center{grid-column:auto}
  .cell label{font-size:11px}.cards3{grid-template-columns:1fr}
- .timeline div{flex-direction:column;gap:5px}.timeline span{text-align:left;max-width:100%}
+ .about-grid,.journey-grid{grid-template-columns:1fr}.timeline div{flex-direction:column;gap:5px}.timeline span{text-align:left;max-width:100%}
  .center-copy{top:12%}.mailpill{bottom:8%}
 }
 @media(prefers-reduced-motion:reduce){.mouse::after{animation:none}}
@@ -168,6 +173,9 @@ footer{position:relative;z-index:2;background:rgba(229,226,223,.94);padding:26px
 <section class="page" id="about"><div class="inner">
  <p class="eyebrow">07 — About</p>
  <h2 class="serif">Editor by day,<br><em>coder by night.</em></h2>
+ <div class="about-grid">
+  <figure class="photo"><img src="images/about.jpg" alt="Tanushka Kamle" loading="lazy"><figcaption>Editor by day, coder by night.</figcaption></figure>
+  <div>
  <p>I'm a creative with coding knowledge — a content creator and video editor turning into an AI engineer. My editing eye shapes how I build: every project is designed to look beautiful <b>and</b> work flawlessly.</p>
  <p>I build fast with AI tools, then debug until it ships. Seventeen live projects in, the standard is simple: real users, real inputs, verified live.</p>
  <div class="facts">
@@ -175,6 +183,8 @@ footer{position:relative;z-index:2;background:rgba(229,226,223,.94);padding:26px
   <div><span>Certifying</span><b>AI &amp; Data Science — iHub IIT Roorkee (Intellipaat)</b></div>
   <div><span>Also</span><b>Content creator &amp; video editor</b></div>
   <div><span>Based in</span><b>Indore, India</b></div>
+ </div>
+  </div>
  </div>
  <h2 class="serif" style="font-size:clamp(32px,4.5vw,56px)">Certification <em>Corner</em></h2>
  <div class="cards3">
@@ -188,10 +198,11 @@ footer{position:relative;z-index:2;background:rgba(229,226,223,.94);padding:26px
  <div class="cards3">
   <div class="mini"><h3>Movie Nerd</h3><p>I don't just watch films, I study them — frames, cuts, colour, sound. Editing taught me storytelling; cinema taught me taste.</p></div>
   <div class="mini"><h3>Makeup Enthusiast</h3><p>Colour, blending, precision — makeup is design you wear. It's where my eye for aesthetics started.</p></div>
-  <div class="mini"><h3>Artistic &amp; Dedicated</h3><p>Everything I make has to look beautiful. When I know what I'm doing, I don't stop until it's done — seventeen live projects shipped.</p></div>
+  <div class="mini"><img src="images/mirror.jpg" alt="Tanushka mirror selfie" loading="lazy"><h3>Artistic &amp; Dedicated</h3><p>Everything I make has to look beautiful. When I know what I'm doing, I don't stop until it's done — seventeen live projects shipped.</p></div>
  </div>
  <h2 class="serif" style="font-size:clamp(32px,4.5vw,56px)">My <em>Journey</em></h2>
- <p><i>Celebrating every version of becoming.</i></p>
+ <div class="journey-grid">
+  <figure class="photo"><img src="images/birthday.jpg" alt="Tanushka celebrating" loading="lazy"><figcaption>Celebrating every version of becoming.</figcaption></figure>
  <div class="timeline">
   <div><b>BCA Graduate</b><span>Built my computer science foundation</span></div>
   <div><b>Content Creator &amp; Video Editor</b><span>Learned storytelling, design and audience</span></div>
@@ -199,6 +210,7 @@ footer{position:relative;z-index:2;background:rgba(229,226,223,.94);padding:26px
   <div><b>AI &amp; Data Science — iHub IIT Roorkee</b><span>SQL, Python, GenAI, ML, Agentic AI</span></div>
   <div><b>Shipped 17 live projects</b><span>SafeSight · Commit Critter · GlamCam · Price Prophet · PosePlay · StackSleuth · ReelRoom · ScamShield UPI · Museboard · Agent Atelier · PaperTrail · Exhibit A · Nova · Portfolio · Bestseller Lens · Voice Assistant · Brew &amp; Beyond</span></div>
   <div><b>Next: AI Engineer</b><span>Building intelligent products people love</span></div>
+ </div>
  </div>
 </div></section>
 
@@ -372,8 +384,8 @@ function apply(time){
  const seg=Math.min(FORMS.length-2,Math.floor(state.p)),frac=state.p-seg;
  camera.position.z=baseZ+state.camZ;
  for(let i=0;i<COUNT;i++){
-  const delay=(i/(COUNT-1))*.16;
-  const local=ease(THREE.MathUtils.clamp(frac*1.16-delay,0,1));
+  const delay=(i/(COUNT-1))*.07;
+  const local=ease(THREE.MathUtils.clamp(frac*1.07-delay,0,1));
   const a=FORMS[seg](i,drift),b=FORMS[seg+1](i,drift);
   const card=cards[i];
   card.position.lerpVectors(a.pos,b.pos,local);
@@ -402,13 +414,13 @@ function apply(time){
 
 /* lenis */
 let lenis=null;
-if(!reduced){lenis=new Lenis({lerp:.09,smoothWheel:true});
+if(!reduced){lenis=new Lenis({lerp:.25,smoothWheel:true,wheelMultiplier:1.15,touchMultiplier:1.1});
  lenis.on('scroll',ScrollTrigger.update);
  gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);}
 
 /* pinned scroll timeline */
 const nav=document.getElementById('nav');
-const tl=gsap.timeline({scrollTrigger:{trigger:'#stage',start:'top top',end:'+=1100%',scrub:1,pin:true,anticipatePin:1}});
+const tl=gsap.timeline({scrollTrigger:{trigger:'#stage',start:'top top',end:'+=1100%',scrub:true,pin:true,anticipatePin:1}});
 tl.to({},{duration:.45})
  .to('#heroText .eyebrow',{opacity:0,duration:.3},.45)
  .to('#headline',{opacity:0,scaleX:1.35,filter:'blur(14px)',duration:.55,ease:'power2.in'},.45)
