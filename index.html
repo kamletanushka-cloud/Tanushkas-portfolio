@@ -3,292 +3,294 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="color-scheme" content="only dark">
-<title>Tanushka's Portfolio — Aspiring AI Engineer & Creative Technologist</title>
+<meta name="color-scheme" content="only light">
+<title>Tanushka Kamle — AI Engineer & Creative Technologist</title>
 <meta name="description" content="Tanushka Kamle — MCA student, aspiring AI engineer, content creator and video editor. I make videos people watch and websites people use.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:only light;--cream:#f6f1e7;--cream2:#efe7d8;--ink:#14120e;--muted:#6f6a5e;--blue:#2440e0;--blue-d:#1a2fb0;--line:#ddd3bf;--card:#fffdf8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.serif{font-family:Fraunces,Georgia,serif}
+header.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 4vw;background:rgba(246,241,231,.92);backdrop-filter:blur(10px)}
+.logo{display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-size:24px;font-weight:600;letter-spacing:-.5px}
+.logo .mark{width:26px;height:26px;border-radius:8px;background:var(--blue);display:grid;place-items:center;color:#fff;font-family:Inter;font-size:14px;font-weight:700}
+nav.pill{display:flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px}
+nav.pill a{font-size:13.5px;font-weight:500;padding:8px 16px;border-radius:999px;color:var(--ink)}
+nav.pill a:hover,nav.pill a.on{background:var(--ink);color:var(--cream)}
+.cta{background:var(--blue);color:#fff;font-size:13.5px;font-weight:600;padding:12px 20px;border-radius:999px;white-space:nowrap}
+.cta:hover{background:var(--blue-d)}
+.hero{text-align:center;padding:9vh 6vw 7vh;max-width:1100px;margin:0 auto}
+.avail{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:var(--muted);border:1px solid var(--line);background:var(--card);padding:8px 16px;border-radius:999px}
+.avail i{width:8px;height:8px;border-radius:50%;background:#1d9e62;display:block}
+.hero h1{font-family:Fraunces,serif;font-weight:500;font-size:clamp(44px,8.5vw,104px);line-height:1.02;letter-spacing:-2px;margin:34px 0 26px}
+.hero h1 em{font-style:italic;font-weight:400;color:var(--blue)}
+.hero p.sub{font-size:17px;line-height:1.65;color:var(--muted);max-width:620px;margin:0 auto}
+.hero .who{margin-top:22px;font-size:13px;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);font-weight:600}
+.arrow-btn{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--blue);color:#fff;font-size:24px;margin:40px auto 0;transition:transform .25s}
+.arrow-btn:hover{transform:translateY(4px)}
+.stats{display:flex;justify-content:center;gap:8vw;padding:10px 6vw 8vh;text-align:center;flex-wrap:wrap}
+.stats b{font-family:Fraunces,serif;font-size:44px;font-weight:500;display:block}
+.stats span{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);font-weight:600}
+section{padding:8vh 4vw;max-width:1320px;margin:0 auto}
+.eyebrow{color:var(--blue);font-size:12.5px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:44px}
+.sec-head h2{font-family:Fraunces,serif;font-weight:500;font-size:clamp(38px,5.5vw,68px);letter-spacing:-1.5px;line-height:1.05;margin-top:14px}
+.sec-head h2 em{font-style:italic;color:var(--blue);font-weight:400}
+.meta{font-size:13px;color:var(--muted);font-weight:500}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:56px 40px}
+.work .shot{display:block;position:relative;border-radius:26px;overflow:hidden;background:#101736;aspect-ratio:4/3}
+.work .shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .5s}
+.work .shot:hover img{transform:scale(1.03)}
+.shot-num{position:absolute;top:16px;left:18px;color:#fff;font-size:12px;font-weight:700;letter-spacing:2px;background:rgba(16,23,54,.55);padding:5px 10px;border-radius:999px}
+.shot.typo{display:grid;place-items:center;background:linear-gradient(140deg,#141c4d,#2440e0)}
+.typo-name{font-family:Fraunces,serif;font-style:italic;font-size:clamp(30px,4vw,48px);color:#f6f1e7;text-align:center;padding:20px}
+.work-cap{padding:20px 4px 0}
+.work-cap h3{font-family:Fraunces,serif;font-weight:500;font-size:27px;letter-spacing:-.5px}
+.work-cap h3 span{font-style:italic;color:var(--muted);font-weight:400}
+.work-meta{font-size:12.5px;color:var(--muted);font-weight:600;letter-spacing:1px;text-transform:uppercase;margin:7px 0 10px}
+.work-desc{font-size:15px;line-height:1.6;color:#454138;max-width:540px}
+.work-links{display:flex;gap:22px;margin-top:14px}
+.work-links a{font-size:13.5px;font-weight:700;color:var(--blue);border-bottom:2px solid var(--blue);padding-bottom:2px}
+.about-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start}
+.about-grid img{width:100%;border-radius:26px;display:block}
+.figcap{font-size:13px;color:var(--muted);margin-top:12px;font-style:italic;font-family:Fraunces,serif;font-size:16px}
+.about-grid p{font-size:17px;line-height:1.75;color:#454138;margin-bottom:20px}
+.about-grid p b{color:var(--ink)}
+.facts{border-top:1px solid var(--line)}
+.facts div{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.facts span{color:var(--muted)}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:30px 26px}
+.step .num{font-family:Fraunces,serif;font-size:40px;color:var(--blue);font-weight:500}
+.step h3{font-family:Fraunces,serif;font-weight:500;font-size:23px;margin:14px 0 10px}
+.step p{font-size:14.5px;line-height:1.65;color:var(--muted)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 34px}
+.pills span{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:10px 18px;font-size:14px;font-weight:500}
+.pills.learn span{color:var(--blue);border-color:#c3cbfa}
+h3.subhead{font-family:Fraunces,serif;font-weight:500;font-size:26px}
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cert{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:30px 26px}
+.cert h3{font-family:Fraunces,serif;font-weight:500;font-size:25px;line-height:1.2}
+.cert .org{color:var(--blue);font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin:10px 0 14px}
+.cert p{font-size:14.5px;line-height:1.65;color:var(--muted)}
+.badge{display:inline-block;margin:18px 0 6px;font-size:12px;font-weight:700;padding:7px 13px;border-radius:999px;background:#e7f4ec;color:#14704a}
+.badge.prog{background:#e4e8fd;color:var(--blue-d)}
+.cert .work-links{margin-top:10px}
+.beyond{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.beyond .step img{width:100%;border-radius:16px;margin-bottom:16px;display:block}
+.journey{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.journey img{width:100%;border-radius:26px;display:block}
+.timeline div{display:flex;justify-content:space-between;gap:24px;padding:20px 0;border-bottom:1px solid var(--line)}
+.timeline div:first-child{border-top:1px solid var(--line)}
+.timeline b{font-family:Fraunces,serif;font-weight:500;font-size:21px}
+.timeline span{color:var(--muted);font-size:14px;text-align:right;max-width:55%;line-height:1.55}
+.contact{text-align:center;padding:12vh 6vw}
+.contact h2{font-family:Fraunces,serif;font-weight:500;font-size:clamp(42px,7vw,88px);letter-spacing:-2px;line-height:1.05;margin:18px 0 22px}
+.contact h2 em{font-style:italic;color:var(--blue);font-weight:400}
+.contact p{color:var(--muted);font-size:16px;max-width:520px;margin:0 auto 36px;line-height:1.65}
+.contact .row{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.btn{border:1.5px solid var(--ink);border-radius:999px;padding:14px 26px;font-size:14px;font-weight:600}
+.btn.solid{background:var(--blue);border-color:var(--blue);color:#fff}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:28px 4vw;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.grid,.about-grid,.journey{grid-template-columns:1fr}.process,.beyond{grid-template-columns:1fr 1fr}.certs{grid-template-columns:1fr}nav.pill{display:none}.timeline div{flex-direction:column;gap:6px}.timeline span{text-align:left;max-width:100%}}
+@media(max-width:560px){.process,.beyond{grid-template-columns:1fr}.cta{padding:10px 15px}.logo{font-size:20px}}
+</style>
 </head>
 <body>
-
-<div class="stars"></div>
-
-<nav>
-  <a href="#" class="logo">TK<span>.</span></a>
-  <div class="nav-links">
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#certifications">Certifications</a>
-    <a href="#beyond">Beyond Code</a>
-    <a href="#journey">Journey</a>
-    <a href="#contact">Contact</a>
-  </div>
-</nav>
-
-<header class="hero">
-  <img src="images/hero.jpg" alt="Tanushka Kamle" class="hero-photo">
-  <p class="eyebrow reveal">WELCOME TO TANUSHKA'S PORTFOLIO</p>
-  <h1 class="reveal">Tanushka Kamle</h1>
-  <h2 class="typing reveal">I'm an <span id="typed"></span><span class="cursor">|</span></h2>
-  <p class="tagline reveal">I make videos people watch and websites people use.</p>
-  <div class="hero-btns reveal">
-    <a href="#projects" class="btn primary">View Projects</a>
-    <a href="#contact" class="btn ghost">Contact Me</a>
-  </div>
-  <a href="#about" class="scroll-hint">⌄</a>
+<header class="top">
+  <a class="logo" href="#"><span class="mark">T</span>tanushka</a>
+  <nav class="pill">
+    <a href="#work" class="on">Work</a><a href="#about">About</a><a href="#process">Process</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="cta" href="#contact">Start a project ↗</a>
 </header>
 
+<div class="hero">
+  <span class="avail"><i></i>Available for internships — 2027</span>
+  <h1>I build <em>intelligent</em><br>products people<br>actually <em>use.</em></h1>
+  <p class="sub">I'm Tanushka Kamle — an MCA student and aspiring AI engineer with a video editor's eye. I make videos people watch and websites people use.</p>
+  <p class="who">AI Engineer · Video Editor · Indore, India</p>
+  <a class="arrow-btn" href="#work" aria-label="See selected work">↓</a>
+</div>
+
+<div class="stats">
+  <div><b>17</b><span>Live Projects</span></div>
+  <div><b>60+</b><span>GitHub Commits</span></div>
+  <div><b>2</b><span>Crafts: Film + Code</span></div>
+</div>
+
+<section id="work">
+  <div class="sec-head">
+    <div><p class="eyebrow">(01) — Selected Work</p><h2>Selected <em>Work</em></h2></div>
+    <p class="meta">2026 / Work (17)</p>
+  </div>
+  <div class="grid">
+<article class="work reveal"><a class="shot" href="https://safesight-4g6g.onrender.com" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/safesight/main/screenshots/detector.png" alt="SafeSight screenshot" loading="lazy" onerror="this.parentNode.classList.add('typo');this.insertAdjacentHTML('afterend','<span class=typo-name>'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(01)</span></a>
+<div class="work-cap"><h3>SafeSight <span>— YOLOv8</span></h3><p class="work-meta">YOLOv8 · Computer Vision · ONNX · Flask · 2026</p>
+<p class="work-desc">PPE safety object detection — YOLOv8 fine-tuned by me (mAP50 0.767, NO-Hardhat 0.911) flagging helmet/vest violations per worker across photo, video and live camera. 16 tests + CI.</p>
+<p class="work-links"><a href="https://safesight-4g6g.onrender.com" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/safesight" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
+<article class="work reveal"><a class="shot" href="https://commit-critter-nu.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/commit-critter/main/screenshots/s1-studio.png" alt="Commit Critter screenshot" loading="lazy" onerror="this.parentNode.classList.add('typo');this.insertAdjacentHTML('afterend','<span class=typo-name>'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(02)</span></a>
+<div class="work-cap"><h3>Commit Critter <span>— GitHub API</span></h3><p class="work-meta">GitHub API · SVG · Pixel Art · 2026</p>
+<p class="work-desc">A pixel pet that evolves from your GitHub activity — feed it commits, watch it grow, share it anywhere with a live SVG card. 18 tests + CI.</p>
+<p class="work-links"><a href="https://commit-critter-nu.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/commit-critter" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
+<article class="work reveal"><a class="shot" href="https://glamcam.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/glamcam/main/screenshots/s1-studio.png" alt="GlamCam screenshot" loading="lazy" onerror="this.parentNode.classList.add('typo');this.insertAdjacentHTML('afterend','<span class=typo-name>'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(03)</span></a>
+<div class="work-cap"><h3>GlamCam <span>— MediaPipe</span></h3><p class="work-meta">MediaPipe · Face Mesh · AR · 2026</p>
+<p class="work-desc">AR makeup try-on with a MediaPipe face mesh — 24 shades mapped to your face in real time, with saved looks. 17 tests + CI.</p>
+<p class="work-links"><a href="https://glamcam.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/glamcam" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
+<article class="work reveal"><a class="shot" href="https://price-prophet-mocha.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/price-prophet/main/screenshots/s1-predictor.png" alt="Price Prophet screenshot" loading="lazy" onerror="this.parentNode.classList.add('typo');this.insertAdjacentHTML('afterend','<span class=typo-name>'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(04)</span></a>
+<div class="work-cap"><h3>Price Prophet <span>— Machine Learning</span></h3><p class="work-meta">Machine Learning · Regression · Data Viz · 2026</p>
+<p class="work-desc">Machine-learning rent prediction built from scratch — R² 0.974 with a waterfall breakdown showing what drives every estimate. 23 tests + CI.</p>
+<p class="work-links"><a href="https://price-prophet-mocha.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/price-prophet" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
+<article class="work reveal"><a class="shot" href="https://poseplay-three.vercel.app" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/poseplay/main/screenshots/s1-game.png" alt="PosePlay screenshot" loading="lazy" onerror="this.parentNode.classList.add('typo');this.insertAdjacentHTML('afterend','<span class=typo-name>'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(05)</span></a>
+<div class="work-cap"><h3>PosePlay <span>— MediaPipe</span></h3><p class="work-meta">MediaPipe · Next.js · TypeScript · 2026</p>
+<p class="work-desc">A hand-tracking arcade game — catch stars and dodge bombs with your hand on webcam, with mouse/touch fallback. 23 tests + CI.</p>
+<p class="work-links"><a href="https://poseplay-three.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/poseplay" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
+<article class="work reveal"><a class="shot typo" href="https://stacksleuth-five.vercel.app" target="_blank" rel="noopener"><span class="typo-name">StackSleuth</span><span class="shot-num">(06)</span></a>
+<div class="work-cap"><h3>StackSleuth <span>— Next.js</span></h3><p class="work-meta">Next.js · TypeScript · Vitest · 2026</p>
+<p class="work-desc">An explainable error explainer — paste a stack trace and get ranked causes and exact fixes from 32 patterns. 44 tests + CI.</p>
+<p class="work-links"><a href="https://stacksleuth-five.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/stacksleuth" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
+<article class="work reveal"><a class="shot" href="https://reelroom-60fq.onrender.com" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/kamletanushka-cloud/reelroom/main/screenshots/s1-home.png" alt="ReelRoom screenshot" loading="lazy" onerror="this.parentNode.classList.add('typo');this.insertAdjacentHTML('afterend','<span class=typo-name>'+this.alt.replace(' screenshot','')+'</span>');this.remove()"><span class="shot-num">(07)</span></a>
+<div class="work-cap"><h3>ReelRoom <span>— Socket.IO</span></h3><p class="work-meta">Socket.IO · Next.js · TypeScript · 2026</p>
+<p class="work-desc">A Socket.IO watch-party — synced YouTube playback in shared rooms with live chat and reactions. 9 tests + CI.</p>
+<p class="work-links"><a href="https://reelroom-60fq.onrender.com" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/reelroom" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
+<article class="work reveal"><a class="shot typo" href="https://scamshield-upi-hazel.vercel.app" target="_blank" rel="noopener"><span class="typo-name">ScamShield UPI</span><span class="shot-num">(08)</span></a>
+<div class="work-cap"><h3>ScamShield UPI <span>— Next.js</span></h3><p class="work-meta">Next.js · TypeScript · Security · 2026</p>
+<p class="work-desc">An explainable UPI risk checker — scores payment requests and QR payloads to catch collect-request tricks and impersonation. Tests + CI.</p>
+<p class="work-links"><a href="https://scamshield-upi-hazel.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/scamshield-upi" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
+<article class="work reveal"><a class="shot typo" href="https://museboard-ten.vercel.app" target="_blank" rel="noopener"><span class="typo-name">Museboard</span><span class="shot-num">(09)</span></a>
+<div class="work-cap"><h3>Museboard <span>— Next.js</span></h3><p class="work-meta">Next.js · Supabase · Postgres · RLS · 2026</p>
+<p class="work-desc">A moodboard for your muses — upload photos and doodles, file them into named collections, public or private, persisted in Supabase.</p>
+<p class="work-links"><a href="https://museboard-ten.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/museboard" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
+<article class="work reveal"><a class="shot typo" href="https://agent-atelier-alpha.vercel.app" target="_blank" rel="noopener"><span class="typo-name">Agent Atelier</span><span class="shot-num">(10)</span></a>
+<div class="work-cap"><h3>Agent Atelier <span>— LangGraph</span></h3><p class="work-meta">LangGraph · Gemini · Multi-Agent · 2026</p>
+<p class="work-desc">One brief, a whole creative crew — a LangGraph planner, four parallel specialists and a judge that scores and sends weak work back for revision.</p>
+<p class="work-links"><a href="https://agent-atelier-alpha.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/agent-atelier" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
+<article class="work reveal"><a class="shot typo" href="https://paper-trail-three-plum.vercel.app" target="_blank" rel="noopener"><span class="typo-name">PaperTrail</span><span class="shot-num">(11)</span></a>
+<div class="work-cap"><h3>PaperTrail <span>— RAG</span></h3><p class="work-meta">RAG · Embeddings · Gemini · 2026</p>
+<p class="work-desc">Ask your documents, follow the trail — a private-by-design RAG document brain that answers with citations to the exact source chunks.</p>
+<p class="work-links"><a href="https://paper-trail-three-plum.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/paper-trail" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
+<article class="work reveal"><a class="shot typo" href="https://exhibit-a-lac.vercel.app" target="_blank" rel="noopener"><span class="typo-name">Exhibit A</span><span class="shot-num">(12)</span></a>
+<div class="work-cap"><h3>Exhibit A <span>— Next.js</span></h3><p class="work-meta">Next.js · Gemini · UX Design · 2026</p>
+<p class="work-desc">Your checkout, under investigation — AI spots hidden charges, fake urgency and preselected add-ons, then stamps a Trap Score verdict.</p>
+<p class="work-links"><a href="https://exhibit-a-lac.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/exhibit-a" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
+<article class="work reveal"><a class="shot typo" href="https://nova-ai-one-pi.vercel.app" target="_blank" rel="noopener"><span class="typo-name">Nova</span><span class="shot-num">(13)</span></a>
+<div class="work-cap"><h3>Nova <span>— Next.js</span></h3><p class="work-meta">Next.js · Gemini · Tailwind CSS · 2026</p>
+<p class="work-desc">A cosmic AI companion — streaming Gemini replies, persona modes, image understanding, voice input and saved chats.</p>
+<p class="work-links"><a href="https://nova-ai-one-pi.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/nova-ai" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
+<article class="work reveal"><a class="shot typo" href="https://kamletanushka-cloud.github.io/Tanushkas-portfolio/" target="_blank" rel="noopener"><span class="typo-name">Tanushka's Portfolio</span><span class="shot-num">(14)</span></a>
+<div class="work-cap"><h3>Tanushka's Portfolio <span>— HTML</span></h3><p class="work-meta">HTML · CSS · JavaScript · GitHub Pages · 2026</p>
+<p class="work-desc">This very website — personal, curated and detailed, redesigned in a minimal editorial style.</p>
+<p class="work-links"><a href="https://kamletanushka-cloud.github.io/Tanushkas-portfolio/" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/Tanushkas-portfolio" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
+<article class="work reveal"><a class="shot typo" href="https://bestseller-lens.onrender.com" target="_blank" rel="noopener"><span class="typo-name">Bestseller Lens</span><span class="shot-num">(15)</span></a>
+<div class="work-cap"><h3>Bestseller Lens <span>— pandas</span></h3><p class="work-meta">pandas · Flask · Chart.js · 2026</p>
+<p class="work-desc">Data dashboard analysing Amazon best-selling books — ratings, reviews, prices, genres, top authors and a personal reading list.</p>
+<p class="work-links"><a href="https://bestseller-lens.onrender.com" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/bestseller-lens" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
+<article class="work reveal"><a class="shot typo" href="https://voice-assistant-qh0c.onrender.com" target="_blank" rel="noopener"><span class="typo-name">Voice Assistant</span><span class="shot-num">(16)</span></a>
+<div class="work-cap"><h3>Voice Assistant <span>— Python</span></h3><p class="work-meta">Python · Flask · Web Speech API · 2026</p>
+<p class="work-desc">Speak commands, hear replies — weather, daily briefing, reminders, notes, timers and music, powered by a Python brain.</p>
+<p class="work-links"><a href="https://voice-assistant-qh0c.onrender.com" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/voice-assistant" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
+<article class="work reveal"><a class="shot typo" href="https://brew-and-beyond-198v.onrender.com" target="_blank" rel="noopener"><span class="typo-name">Brew & Beyond</span><span class="shot-num">(17)</span></a>
+<div class="work-cap"><h3>Brew & Beyond <span>— Flask</span></h3><p class="work-meta">Flask · SQLite · Leaflet · 2026</p>
+<p class="work-desc">Café discovery web app — search any city or find cafés near you on an interactive map, filter results, curate favourites.</p>
+<p class="work-links"><a href="https://brew-and-beyond-198v.onrender.com" target="_blank" rel="noopener">Live Demo ↗</a><a href="https://github.com/kamletanushka-cloud/brew-and-beyond" target="_blank" rel="noopener">GitHub ↗</a></p></div></article>
+
+  </div>
+</section>
+
 <section id="about">
-  <h2 class="section-title reveal">About Me</h2>
+  <div class="sec-head"><div><p class="eyebrow">(02) — About</p><h2>Editor by day,<br><em>coder by night.</em></h2></div></div>
   <div class="about-grid">
-    <figure class="reveal">
-      <img src="images/about.jpg" alt="Tanushka Kamle" class="about-photo">
-      <figcaption class="caption">Editor by day, coder by night 🌙</figcaption>
-    </figure>
-    <div class="reveal">
-      <p>I'm a creative with coding knowledge — a content creator and video editor
-      turning into an AI engineer. My editing eye shapes how I build: every project
-      is designed to look beautiful <em>and</em> work flawlessly.</p>
-      <p>🎓 MCA student at <strong>IIPS, DAVV Indore</strong><br>
-      🤖 Pursuing <strong>AI &amp; Data Science</strong> certification with iHub IIT Roorkee (Intellipaat) —
-      SQL, Python, pandas, GenAI &amp; LLMs, Agentic AI, Machine Learning, Deep Learning, MLOps<br>
-      🎬 Content creator &amp; video editor — storytelling is my first language<br>
-      ⚡ Vibe coder: I build fast with AI tools, then debug until it ships</p>
-      <div class="stats">
-        <div><strong>17</strong><span>Live Projects</span></div>
-        <div><strong>60+</strong><span>GitHub Commits</span></div>
-        <div><strong>2</strong><span>Crafts: Film + Code</span></div>
+    <figure><img src="images/about.jpg" alt="Tanushka Kamle"><figcaption class="figcap">Editor by day, coder by night.</figcaption></figure>
+    <div>
+      <p>I'm a creative with coding knowledge — a content creator and video editor turning into an AI engineer. My editing eye shapes how I build: every project is designed to look beautiful <em>and</em> work flawlessly.</p>
+      <p>I build fast with AI tools, then debug until it ships. Seventeen live projects in, the standard is simple: real users, real inputs, verified live.</p>
+      <div class="facts">
+        <div><span>Studying</span><b>MCA — IIPS, DAVV Indore</b></div>
+        <div><span>Certifying</span><b>AI &amp; Data Science — iHub IIT Roorkee (Intellipaat)</b></div>
+        <div><span>Also</span><b>Content creator &amp; video editor</b></div>
+        <div><span>Based in</span><b>Indore, India</b></div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="projects">
-  <h2 class="section-title reveal">Featured Projects</h2>
-  <div class="cards">
-        <article class="card reveal"><div class="card-emoji">🦺</div><h3>SafeSight</h3><p>PPE safety object detection — YOLOv8 fine-tuned by me (mAP50 0.767, NO-Hardhat 0.911) flagging helmet/vest violations per worker across photo, video and live camera. 16 tests + CI.</p><div class="tags"><span>YOLOv8</span><span>Computer Vision</span><span>ONNX</span><span>Flask</span></div><div class="card-btns"><a href="https://safesight-4g6g.onrender.com" target="_blank" class="btn primary small">Live Demo</a><a href="https://github.com/kamletanushka-cloud/safesight" target="_blank" class="btn ghost small">GitHub</a><a href="https://github.com/kamletanushka-cloud/safesight#model-card" target="_blank" class="btn ghost small">Model Card</a></div></article><article class="card reveal"><div class="card-emoji">🐾</div><h3>Commit Critter</h3><p>A pixel pet that evolves from your GitHub activity — feed it commits, watch it grow, and share it anywhere with a live SVG card. 18 tests + CI.</p><div class="tags"><span>GitHub API</span><span>SVG</span><span>Pixel Art</span></div><div class="card-btns"><a href="https://commit-critter-nu.vercel.app" target="_blank" class="btn primary small">Live Demo</a><a href="https://github.com/kamletanushka-cloud/commit-critter" target="_blank" class="btn ghost small">GitHub</a></div></article><article class="card reveal"><div class="card-emoji">💄</div><h3>GlamCam</h3><p>AR makeup try-on with a MediaPipe face mesh — 24 shades mapped to your face in real time, with saved looks. 17 tests + CI.</p><div class="tags"><span>MediaPipe</span><span>Face Mesh</span><span>AR</span></div><div class="card-btns"><a href="https://glamcam.vercel.app" target="_blank" class="btn primary small">Live Demo</a><a href="https://github.com/kamletanushka-cloud/glamcam" target="_blank" class="btn ghost small">GitHub</a></div></article><article class="card reveal"><div class="card-emoji">🔮</div><h3>Price Prophet</h3><p>Machine-learning rent prediction built from scratch — R² 0.974 with a waterfall breakdown showing what drives every estimate. 23 tests + CI.</p><div class="tags"><span>Machine Learning</span><span>Regression</span><span>Data Viz</span></div><div class="card-btns"><a href="https://price-prophet-mocha.vercel.app" target="_blank" class="btn primary small">Live Demo</a><a href="https://github.com/kamletanushka-cloud/price-prophet" target="_blank" class="btn ghost small">GitHub</a></div></article><article class="card reveal"><div class="card-emoji">✋</div><h3>PosePlay</h3><p>A TensorFlow.js hand-tracking arcade game — catch stars and dodge bombs with your hand on webcam, with mouse/touch fallback. 14 tests + CI.</p><div class="tags"><span>TensorFlow.js</span><span>MediaPipe</span><span>Next.js</span><span>TypeScript</span><span>Vitest</span></div><div class="card-btns"><a href="https://poseplay-three.vercel.app" target="_blank" class="btn primary small">Live Demo</a><a href="https://github.com/kamletanushka-cloud/poseplay" target="_blank" class="btn ghost small">GitHub</a></div></article><article class="card reveal"><div class="card-emoji">🔎</div><h3>StackSleuth</h3><p>An explainable error explainer — paste a stack trace and get ranked causes and exact fixes from 32 patterns. 32 tests + CI.</p><div class="tags"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Vitest</span><span>GitHub Actions</span></div><div class="card-btns"><a href="https://stacksleuth-five.vercel.app" target="_blank" class="btn primary small">Live Demo</a><a href="https://github.com/kamletanushka-cloud/stacksleuth" target="_blank" class="btn ghost small">GitHub</a></div></article><article class="card reveal"><div class="card-emoji">🎬</div><h3>ReelRoom</h3><p>A Socket.IO watch-party — synced YouTube playback in shared rooms with live chat and reactions. 9 tests + CI.</p><div class="tags"><span>Socket.IO</span><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Vitest</span></div><div class="card-btns"><a href="https://reelroom-60fq.onrender.com" target="_blank" class="btn primary small">Live Demo</a><a href="https://github.com/kamletanushka-cloud/reelroom" target="_blank" class="btn ghost small">GitHub</a></div></article><article class="card reveal">
-          <div class="card-emoji">🛡️</div>
-          <h3>ScamShield UPI</h3>
-          <p>An explainable UPI risk checker — scores UPI IDs, payment requests and QR payloads to catch collect-request tricks, impersonation IDs and suspicious QR payloads, with unit tests and CI.</p>
-          <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Vitest</span><span>GitHub Actions</span></div>
-          <div class="card-btns">
-            <a href="https://scamshield-upi-hazel.vercel.app" target="_blank" class="btn primary small">Live Demo</a>
-            <a href="https://github.com/kamletanushka-cloud/scamshield-upi" target="_blank" class="btn ghost small">GitHub</a>
-          </div>
-        </article>
-    <article class="card reveal">
-      <div class="card-emoji">🖼️</div>
-      <h3>Museboard</h3>
-      <p>A moodboard for your muses — sign up, upload photos and doodles, file them into named collections, and keep public or private archives that persist in hosted Supabase.</p>
-      <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Supabase</span><span>Postgres</span><span>RLS</span></div>
-      <div class="card-btns">
-        <a href="https://museboard-ten.vercel.app" target="_blank" class="btn primary small">Live Demo</a>
-        <a href="https://github.com/kamletanushka-cloud/museboard" target="_blank" class="btn ghost small">GitHub</a>
-      </div>
-    </article>
-    <article class="card reveal">
-      <div class="card-emoji">🎨</div>
-      <h3>Agent Atelier</h3>
-      <p>One brief, a whole creative crew — a LangGraph planner, four parallel specialists and a judge that scores out of 10 and sends weak work back for revision.</p>
-      <div class="tags"><span>LangGraph</span><span>Next.js</span><span>TypeScript</span><span>Gemini</span><span>Multi-Agent</span></div>
-      <div class="card-btns">
-        <a href="https://agent-atelier-alpha.vercel.app" target="_blank" class="btn primary small">Live Demo</a>
-        <a href="https://github.com/kamletanushka-cloud/agent-atelier" target="_blank" class="btn ghost small">GitHub</a>
-      </div>
-    </article>
-    <article class="card reveal">
-      <div class="card-emoji">🗂️</div>
-      <h3>PaperTrail</h3>
-      <p>Ask your documents, follow the trail — a private-by-design RAG document brain that answers with citations back to the exact source chunks.</p>
-      <div class="tags"><span>RAG</span><span>Embeddings</span><span>Next.js</span><span>TypeScript</span><span>Gemini</span></div>
-      <div class="card-btns">
-        <a href="https://paper-trail-three-plum.vercel.app" target="_blank" class="btn primary small">Live Demo</a>
-        <a href="https://github.com/kamletanushka-cloud/paper-trail" target="_blank" class="btn ghost small">GitHub</a>
-      </div>
-    </article>
-    <article class="card reveal">
-      <div class="card-emoji">🔍</div>
-      <h3>Exhibit A</h3>
-      <p>Your checkout, under investigation — AI spots hidden charges, fake urgency and preselected add-ons, then stamps a Trap Score verdict.</p>
-      <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Gemini</span><span>UX Design</span></div>
-      <div class="card-btns">
-        <a href="https://exhibit-a-lac.vercel.app" target="_blank" class="btn primary small">Live Demo</a>
-        <a href="https://github.com/kamletanushka-cloud/exhibit-a" target="_blank" class="btn ghost small">GitHub</a>
-      </div>
-    </article>
-    <article class="card reveal">
-      <div class="card-emoji">🌌</div>
-      <h3>Nova</h3>
-      <p>A cosmic AI companion — streaming Gemini replies, Movie/Beauty/Code persona modes, image understanding, voice input and saved chats.</p>
-      <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Gemini</span><span>Tailwind CSS</span></div>
-      <div class="card-btns">
-        <a href="https://nova-ai-one-pi.vercel.app" target="_blank" class="btn primary small">Live Demo</a>
-        <a href="https://github.com/kamletanushka-cloud/nova-ai" target="_blank" class="btn ghost small">GitHub</a>
-      </div>
-    </article>
-    <article class="card reveal">
-      <div class="card-emoji">✨</div>
-      <h3>Tanushka's Portfolio</h3>
-      <p>This very website — a cosmic, personal, curated portfolio with my projects, certifications, brand story and journey.</p>
-      <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub Pages</span></div>
-      <div class="card-btns">
-        <a href="https://kamletanushka-cloud.github.io/Tanushkas-portfolio/" target="_blank" class="btn primary small">Live Demo</a>
-        <a href="https://github.com/kamletanushka-cloud/Tanushkas-portfolio" target="_blank" class="btn ghost small">GitHub</a>
-      </div>
-    </article>
-    <article class="card reveal">
-      <div class="card-emoji">📚</div>
-      <h3>Bestseller Lens</h3>
-      <p>Data dashboard analysing Amazon best-selling books — ratings, reviews, prices, genres, top authors, computed insights and a personal reading list.</p>
-      <div class="tags"><span>pandas</span><span>Flask</span><span>Chart.js</span><span>Data Analysis</span></div>
-      <div class="card-btns">
-        <a href="https://bestseller-lens.onrender.com" target="_blank" class="btn primary small">Live Demo</a>
-        <a href="https://github.com/kamletanushka-cloud/bestseller-lens" target="_blank" class="btn ghost small">GitHub</a>
-      </div>
-    </article>
-    <article class="card reveal">
-      <div class="card-emoji">🎙️</div>
-      <h3>Voice Assistant</h3>
-      <p>Speak commands, hear replies — weather, daily briefing, reminders, notes, timers and music, powered by a Python brain.</p>
-      <div class="tags"><span>Python</span><span>Flask</span><span>Web Speech API</span><span>SQLite</span></div>
-      <div class="card-btns">
-        <a href="https://voice-assistant-qh0c.onrender.com" target="_blank" class="btn primary small">Live Demo</a>
-        <a href="https://github.com/kamletanushka-cloud/voice-assistant" target="_blank" class="btn ghost small">GitHub</a>
-      </div>
-    </article>
-    <article class="card reveal">
-      <div class="card-emoji">☕</div>
-      <h3>Brew &amp; Beyond</h3>
-      <p>Café discovery web app — search any city or find cafés near you on an interactive map, filter results, and curate your own favourites list.</p>
-      <div class="tags"><span>Flask</span><span>SQLite</span><span>Leaflet</span><span>OpenStreetMap</span></div>
-      <div class="card-btns">
-        <a href="https://brew-and-beyond-198v.onrender.com" target="_blank" class="btn primary small">Live Demo</a>
-        <a href="https://github.com/kamletanushka-cloud/brew-and-beyond" target="_blank" class="btn ghost small">GitHub</a>
-      </div>
-    </article>
+<section id="process">
+  <div class="sec-head"><div><p class="eyebrow">(03) — Process</p><h2>How I <em>build</em></h2></div></div>
+  <div class="process">
+    <div class="step reveal"><div class="num">01</div><h3>Idea</h3><p>Start from a real problem worth solving — safety violations, UPI scams, documents you can't search — not a tutorial clone.</p></div>
+    <div class="step reveal"><div class="num">02</div><h3>Build</h3><p>Design first, distinct every time. Then the model, the API and the interface, in small pieces I can explain end to end.</p></div>
+    <div class="step reveal"><div class="num">03</div><h3>Test</h3><p>Real manually-typed inputs, absurd edge cases, phone screens. Tests and CI on the serious builds.</p></div>
+    <div class="step reveal"><div class="num">04</div><h3>Ship</h3><p>Deploy, verify live, write the README with screenshots and honest limitations. Then list it here, newest first.</p></div>
   </div>
-</section>
-
-<section id="skills">
-  <h2 class="section-title reveal">Skills</h2>
-  <h3 class="skill-head reveal">Building with now</h3>
-  <div class="pills reveal">
-    <span>Python</span><span>Flask</span><span>TypeScript</span><span>Next.js</span><span>TensorFlow.js</span><span>Machine Learning</span><span>MediaPipe</span><span>Socket.IO</span><span>JavaScript</span><span>HTML5</span>
-    <span>CSS3</span><span>Tailwind CSS</span><span>Supabase</span><span>LangGraph</span><span>Gemini AI</span><span>SQLite</span><span>pandas</span><span>Git &amp; GitHub</span>
-    <span>Video Editing</span><span>Content Creation</span>
-  </div>
-  <h3 class="skill-head reveal">Currently learning</h3>
-  <div class="pills learning reveal">
-    <span>SQL</span><span>Machine Learning</span><span>GenAI &amp; LLMs</span>
-    <span>LangChain</span><span>Agentic AI</span><span>Deep Learning</span><span>MLOps</span>
+  <div style="margin-top:64px">
+    <h3 class="subhead">Building with now</h3>
+    <div class="pills"><span>Python</span><span>Flask</span><span>TypeScript</span><span>Next.js</span><span>YOLOv8</span><span>Machine Learning</span><span>MediaPipe</span><span>Socket.IO</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>Supabase</span><span>LangGraph</span><span>Gemini AI</span><span>SQLite</span><span>pandas</span><span>Git &amp; GitHub</span><span>Video Editing</span><span>Content Creation</span></div>
+    <h3 class="subhead">Currently learning</h3>
+    <div class="pills learn"><span>SQL</span><span>GenAI &amp; LLMs</span><span>LangChain</span><span>Agentic AI</span><span>Deep Learning</span><span>MLOps</span></div>
   </div>
 </section>
 
 <section id="certifications">
-  <h2 class="section-title reveal">Certification Corner 🏆</h2>
-  <div class="cards">
-    <article class="card cert featured reveal">
-      <div class="card-emoji">🎓</div>
-      <h3>AI &amp; Data Science</h3>
-      <p class="cert-org">iHub IIT Roorkee · Intellipaat</p>
-      <p>SQL, Python, pandas, GenAI &amp; LLMs, Agentic AI, Machine Learning,
-      Deep Learning and MLOps — the certification powering my AI engineer journey.</p>
-      <span class="cert-badge in-progress">● Currently Pursuing</span>
-      <div class="card-btns">
-        <a href="certificates/intellipaat-ai-data-science.pdf" target="_blank" class="btn primary small">View Certificate</a>
-      </div>
-    </article>
-    <article class="card cert reveal">
-      <div class="card-emoji">💻</div>
-      <h3>Full Stack Web Development</h3>
-      <p class="cert-org">DevTown · June 2024</p>
-      <p>Self-paced full-stack training with project completion —
-      the foundation behind Brew &amp; Beyond, Voice Assistant and this very website.</p>
-      <span class="cert-badge done">✓ Completed</span>
-      <div class="card-btns">
-        <a href="certificates/devtown-completion.pdf" target="_blank" class="btn ghost small">Certificate</a>
-        <a href="https://cert.devtown.in/verify/85msqKgBj" target="_blank" class="btn ghost small">Verify</a>
-      </div>
-    </article>
-    <article class="card cert reveal">
-      <div class="card-emoji">🤖</div>
-      <h3>ChatGPT &amp; AI Tools</h3>
-      <p class="cert-org">Skill Nation · April 2024</p>
-      <p>Live workshop on ChatGPT and AI tools — where my fascination
-      with building alongside AI first began.</p>
-      <span class="cert-badge done">✓ Completed</span>
-      <div class="card-btns">
-        <a href="certificates/skillnation-chatgpt-ai.pdf" target="_blank" class="btn ghost small">Certificate</a>
-      </div>
-    </article>
+  <div class="sec-head"><div><p class="eyebrow">(04) — Certifications</p><h2>Certification <em>Corner</em></h2></div></div>
+  <div class="certs">
+    <article class="cert reveal"><h3>AI &amp; Data Science</h3><p class="org">iHub IIT Roorkee · Intellipaat</p><p>SQL, Python, pandas, GenAI &amp; LLMs, Agentic AI, Machine Learning, Deep Learning and MLOps — the certification powering my AI engineer journey.</p><span class="badge prog">● Currently Pursuing</span><p class="work-links"><a href="certificates/intellipaat-ai-data-science.pdf" target="_blank">View Certificate ↗</a></p></article>
+    <article class="cert reveal"><h3>Full Stack Web Development</h3><p class="org">DevTown · June 2024</p><p>Self-paced full-stack training with project completion — the foundation behind Brew &amp; Beyond, Voice Assistant and this very website.</p><span class="badge">✓ Completed</span><p class="work-links"><a href="certificates/devtown-completion.pdf" target="_blank">Certificate ↗</a><a href="https://cert.devtown.in/verify/85msqKgBj" target="_blank">Verify ↗</a></p></article>
+    <article class="cert reveal"><h3>ChatGPT &amp; AI Tools</h3><p class="org">Skill Nation · April 2024</p><p>Live workshop on ChatGPT and AI tools — where my fascination with building alongside AI first began.</p><span class="badge">✓ Completed</span><p class="work-links"><a href="certificates/skillnation-chatgpt-ai.pdf" target="_blank">Certificate ↗</a></p></article>
   </div>
 </section>
 
 <section id="beyond">
-  <h2 class="section-title reveal">Beyond Code</h2>
-  <div class="cards">
-    <article class="card reveal">
-      <div class="card-emoji">🎬</div>
-      <h3>Movie Nerd</h3>
-      <p>I don't just watch films, I study them — frames, cuts, colour, sound.
-      Editing taught me storytelling; cinema taught me taste.</p>
-    </article>
-    <article class="card reveal">
-      <div class="card-emoji">💄</div>
-      <h3>Makeup Enthusiast</h3>
-      <p>Colour, blending, precision — makeup is design you wear.
-      It's where my eye for aesthetics started.</p>
-    </article>
-    <article class="card reveal">
-      <img src="images/mirror.jpg" alt="Tanushka mirror selfie" class="card-img">
-      <div class="card-emoji">🎨</div>
-      <h3>Artistic</h3>
-      <p>Everything I make has to look beautiful. If it doesn't feel
-      right visually, it isn't finished.</p>
-    </article>
-    <article class="card reveal">
-      <div class="card-emoji">🔥</div>
-      <h3>Dedicated</h3>
-      <p>When I know what I'm doing, I don't stop until it's done.
-         Seventeen live projects shipped — that’s  not luck, that’s focus.</p>
-    </article>
+  <div class="sec-head"><div><p class="eyebrow">(05) — Beyond Code</p><h2>Beyond <em>Code</em></h2></div></div>
+  <div class="beyond">
+    <div class="step reveal"><div class="num">01</div><h3>Movie Nerd</h3><p>I don't just watch films, I study them — frames, cuts, colour, sound. Editing taught me storytelling; cinema taught me taste.</p></div>
+    <div class="step reveal"><div class="num">02</div><h3>Makeup Enthusiast</h3><p>Colour, blending, precision — makeup is design you wear. It's where my eye for aesthetics started.</p></div>
+    <div class="step reveal"><img src="images/mirror.jpg" alt="Tanushka mirror selfie"><h3>Artistic</h3><p>Everything I make has to look beautiful. If it doesn't feel right visually, it isn't finished.</p></div>
+    <div class="step reveal"><div class="num">04</div><h3>Dedicated</h3><p>When I know what I'm doing, I don't stop until it's done. Seventeen live projects shipped — that's not luck, that's focus.</p></div>
   </div>
 </section>
 
 <section id="journey">
-  <h2 class="section-title reveal">My Journey</h2>
-  <div class="journey-photo reveal">
-    <img src="images/birthday.jpg" alt="Tanushka celebrating">
-    <p class="caption">Celebrating every version of becoming ✨</p>
-  </div>
-  <div class="timeline reveal">
-    <div><strong>BCA Graduate</strong><span>Built my computer science foundation</span></div>
-    <div><strong>Content Creator &amp; Video Editor</strong><span>Learned storytelling, design and audience</span></div>
-    <div><strong>MCA @ IIPS, DAVV Indore</strong><span>Going deeper into software &amp; AI</span></div>
-    <div><strong>AI &amp; Data Science — iHub IIT Roorkee</strong><span>SQL, Python, GenAI, ML, Agentic AI</span></div>
-    <div><strong>Shipped 17 live projects</strong><span>SafeSight · Commit Critter · GlamCam · Price Prophet · PosePlay · StackSleuth · ReelRoom · ScamShield UPI · Museboard · Agent Atelier · PaperTrail · Exhibit A · Nova · Portfolio · Bestseller Lens · Voice Assistant · Brew &amp; Beyond</span></div>
-    <div><strong>Next: AI Engineer 🚀</strong><span>Building intelligent products people love</span></div>
+  <div class="sec-head"><div><p class="eyebrow">(06) — Journey</p><h2>My <em>Journey</em></h2></div></div>
+  <div class="journey">
+    <figure><img src="images/birthday.jpg" alt="Tanushka celebrating"><figcaption class="figcap">Celebrating every version of becoming.</figcaption></figure>
+    <div class="timeline">
+      <div><b>BCA Graduate</b><span>Built my computer science foundation</span></div>
+      <div><b>Content Creator &amp; Video Editor</b><span>Learned storytelling, design and audience</span></div>
+      <div><b>MCA @ IIPS, DAVV Indore</b><span>Going deeper into software &amp; AI</span></div>
+      <div><b>AI &amp; Data Science — iHub IIT Roorkee</b><span>SQL, Python, GenAI, ML, Agentic AI</span></div>
+      <div><b>Shipped 17 live projects</b><span>SafeSight · Commit Critter · GlamCam · Price Prophet · PosePlay · StackSleuth · ReelRoom · ScamShield UPI · Museboard · Agent Atelier · PaperTrail · Exhibit A · Nova · Portfolio · Bestseller Lens · Voice Assistant · Brew &amp; Beyond</span></div>
+      <div><b>Next: AI Engineer</b><span>Building intelligent products people love</span></div>
+    </div>
   </div>
 </section>
 
-<section id="contact">
-  <h2 class="section-title reveal">Let's Connect</h2>
-  <p class="contact-line reveal">Open to internships, collaborations and creative-tech conversations.</p>
-  <div class="hero-btns reveal">
-    <a href="mailto:kamletanushka@gmail.com" class="btn primary">📧 Email Me</a>
-    <a href="https://www.linkedin.com/in/tanushka-kamle-8ab63a359" target="_blank" class="btn ghost">LinkedIn</a>
-    <a href="https://github.com/kamletanushka-cloud" target="_blank" class="btn ghost">GitHub</a>
-    <a href="https://instagram.com/tanushkaakamle" target="_blank" class="btn ghost">Instagram</a>
+<section id="contact" class="contact">
+  <p class="eyebrow">(07) — Contact</p>
+  <h2>Let's build<br>something <em>alive.</em></h2>
+  <p>Open to internships, collaborations and creative-tech conversations.</p>
+  <div class="row">
+    <a class="btn solid" href="mailto:kamletanushka@gmail.com">Email Me ↗</a>
+    <a class="btn" href="https://www.linkedin.com/in/tanushka-kamle-8ab63a359" target="_blank">LinkedIn</a>
+    <a class="btn" href="https://github.com/kamletanushka-cloud" target="_blank">GitHub</a>
+    <a class="btn" href="https://instagram.com/tanushkaakamle" target="_blank">Instagram</a>
   </div>
 </section>
 
 <footer>
-  <p>Editor by day, coder by night. Learning, building, shipping — one project at a time 🌙</p>
-  <p>© 2026 Tanushka Kamle · Indore, India</p>
+  <span>Editor by day, coder by night. Learning, building, shipping — one project at a time.</span>
+  <span>© 2026 Tanushka Kamle · Indore, India</span>
 </footer>
 
-<script src="js/script.js"></script>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
