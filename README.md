@@ -29,8 +29,8 @@ No per-section carousels; cards are created once and never destroyed.
 8. **Contact** — form (mailto compose) + socials
 
 18 projects, newest first: CampusConnect, SafeSight, Commit Critter, GlamCam, Price Prophet,
-PosePlay, StackSleuth, ReelRoom, ScamShield UPI, Museboard, Agent Atelier,
-PaperTrail, Exhibit A, Nova, Portfolio, Bestseller Lens, Voice Assistant,
+PosePlay, StackSleuth, ReelRoom, ScamShield UPI, Museboard, J.A.R.V.I.S. Atelier,
+PaperTrail, Exhibit A, J.A.R.V.I.S., Portfolio, Bestseller Lens, Voice Assistant,
 Brew & Beyond.
 
 Mobile uses fewer cards and a simpler tunnel; `prefers-reduced-motion` disables
